@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+packets.db
+alerts.log
+main_backup.py
